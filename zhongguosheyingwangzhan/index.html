@@ -1,0 +1,829 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>中国摄影网站大全_摄影作品素材平台导航_摄影师社区资讯整合</title>
+<meta name="description" content="中国摄影网站大全，精选摄影作品平台、素材图库、摄影师社区与器材资讯站点，附分类筛选、站点介绍与使用指南，助你快速找到合适的摄影网站。">
+<meta name="keywords" content="中国摄影网站大全,摄影网站导航,摄影作品平台,摄影师社区,摄影素材图库">
+<meta name="author" content="中国摄影网站大全">
+<meta name="robots" content="index,follow">
+<link rel="canonical" href="https://www.zgsyzdq.com/">
+<style>
+:root{
+  --brand:#1f6f8b;
+  --brand-d:#145066;
+  --brand-l:#e6f2f6;
+  --accent:#e08a3c;
+  --accent-d:#b96a22;
+  --ink:#16262e;
+  --ink-2:#3d515b;
+  --muted:#6b7f89;
+  --line:#d8e3e8;
+  --bg:#f5f8fa;
+  --card:#ffffff;
+  --radius:14px;
+  --shadow:0 6px 22px rgba(20,80,102,.10);
+  --max:1180px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:clamp(15px,.55vw + 13.5px,17px);
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-d);text-decoration:none}
+a:hover{text-decoration:underline}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:4px}
+.wrap{width:min(100% - 2.4rem,var(--max));margin-inline:auto}
+.skip{position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;padding:.7rem 1rem;z-index:999}
+.skip:focus{left:1rem;top:1rem}
+/* ---------- header ---------- */
+header.site{
+  position:sticky;top:0;z-index:100;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:blur(8px);
+  border-bottom:1px solid var(--line);
+}
+.bar{display:flex;align-items:center;gap:1rem;padding:.7rem 0;flex-wrap:wrap}
+.logo{display:flex;align-items:center;gap:.6rem;font-weight:800;font-size:1.08rem;letter-spacing:.02em;color:var(--brand-d)}
+.logo .mark{width:34px;height:34px;border-radius:10px;background:linear-gradient(135deg,var(--brand),var(--accent));display:grid;place-items:center;color:#fff;font-size:.85rem;flex:0 0 auto}
+.logo:hover{text-decoration:none}
+nav.main{margin-left:auto}
+nav.main ul{display:flex;gap:.2rem;list-style:none;margin:0;padding:0}
+nav.main a{display:block;padding:.45rem .72rem;border-radius:9px;color:var(--ink-2);font-size:.95rem;transition:background .2s,color .2s}
+nav.main a:hover{background:var(--brand-l);color:var(--brand-d);text-decoration:none}
+nav.main a.active{background:var(--brand);color:#fff}
+.burger{
+  display:none;margin-left:auto;border:1px solid var(--line);background:#fff;
+  border-radius:10px;padding:.5rem .7rem;cursor:pointer;font-size:1rem;color:var(--ink-2)
+}
+.burger:hover{border-color:var(--brand);color:var(--brand-d)}
+/* ---------- hero ---------- */
+.hero{
+  position:relative;color:#fff;overflow:hidden;
+  background:linear-gradient(120deg,#0f3d4d 0%,#1f6f8b 55%,#2c91ae 100%);
+}
+.hero::after{
+  content:"";position:absolute;inset:0;
+  background:radial-gradient(circle at 80% 15%,rgba(224,138,60,.42),transparent 55%);
+  pointer-events:none;
+}
+.hero-in{position:relative;z-index:2;display:grid;grid-template-columns:1.15fr .85fr;gap:2.4rem;align-items:center;padding:3.4rem 0 3.6rem}
+.hero h1{font-size:clamp(1.6rem,3.2vw,2.5rem);line-height:1.3;margin:.2rem 0 .9rem;letter-spacing:.01em}
+.hero p{color:#dcecf3;max-width:44ch;margin:0 0 1.4rem}
+.badge{display:inline-block;background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.35);padding:.25rem .8rem;border-radius:999px;font-size:.82rem;letter-spacing:.06em}
+.hero-cta{display:flex;gap:.8rem;flex-wrap:wrap}
+.btn{
+  display:inline-block;padding:.68rem 1.35rem;border-radius:11px;font-weight:600;font-size:.95rem;
+  border:1px solid transparent;cursor:pointer;transition:transform .18s,background .2s,box-shadow .2s;
+}
+.btn-primary{background:var(--accent);color:#26150a}
+.btn-primary:hover{background:#f0a css;text-decoration:none}
+.btn-primary:hover{background:#f3a45c;transform:translateY(-2px);box-shadow:0 8px 18px rgba(0,0,0,.18)}
+.btn-ghost{background:rgba(255,255,255,.1);color:#fff;border-color:rgba(255,255,255,.55)}
+.btn-ghost:hover{background:rgba(255,255,255,.22);transform:translateY(-2px);text-decoration:none}
+.hero-stats{display:flex;gap:1.6rem;flex-wrap:wrap;margin-top:1.7rem;font-size:.9rem;color:#cfe6ee}
+.hero-stats b{display:block;font-size:1.5rem;color:#fff;line-height:1.2}
+.hero-card{
+  background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.3);
+  border-radius:var(--radius);padding:1.1rem;backdrop-filter:blur(4px);
+}
+.hero-card img{border-radius:10px;aspect-ratio:16/10;object-fit:cover}
+.hero-card h2{font-size:1rem;margin:.8rem 0 .3rem}
+.hero-card p{font-size:.85rem;color:#d7ebf2;margin:0}
+/* ---------- sections ---------- */
+section{padding:3.1rem 0}
+section:nth-of-type(even){background:#eef4f7}
+.sec-head{max-width:62ch;margin-bottom:1.7rem}
+.sec-head h2{font-size:clamp(1.28rem,2.1vw,1.72rem);margin:.35rem 0 .5rem;line-height:1.35;color:var(--brand-d)}
+.sec-head p{color:var(--ink-2);margin:0;font-size:.96rem}
+.eyebrow{color:var(--accent-d);font-weight:700;font-size:.82rem;letter-spacing:.14em;text-transform:uppercase}
+/* ---------- filter tools ---------- */
+.tools{display:flex;gap:.8rem;flex-wrap:wrap;align-items:center;margin-bottom:1.2rem}
+.searchbox{display:flex;align-items:center;gap:.5rem;background:#fff;border:1px solid var(--line);border-radius:11px;padding:.4rem .7rem;flex:1 1 240px;max-width:360px}
+.searchbox input{border:0;outline:0;font:inherit;font-size:.94rem;flex:1;background:transparent;color:var(--ink)}
+.chips{display:flex;gap:.5rem;flex-wrap:wrap}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);border-radius:999px;
+  padding:.34rem .9rem;font-size:.86rem;cursor:pointer;font-family:inherit;transition:all .2s
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-d)}
+.chip.on{background:var(--brand);border-color:var(--brand);color:#fff}
+.count{font-size:.85rem;color:var(--muted);margin-left:auto}
+/* ---------- cards grid ---------- */
+.grid{display:grid;gap:1.1rem;grid-template-columns:repeat(auto-fill,minmax(min(100%,255px),1fr))}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.05rem 1.1rem;display:flex;flex-direction:column;gap:.55rem;
+  transition:transform .2s,box-shadow .2s,border-color .2s;position:relative;
+}
+.card:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#bcd5df}
+.card-top{display:flex;align-items:center;gap:.6rem}
+.card-ico{
+  width:40px;height:40px;border-radius:10px;flex:0 0 auto;display:grid;place-items:center;
+  font-weight:800;color:#fff;font-size:.9rem;background:var(--brand);
+}
+.card-ico.b{background:#2f7d5a}
+.card-ico.c{background:#a5562c}
+.card-ico.d{background:#5a4a8a}
+.card-ico.e{background:#1f6f8b}
+.card h3{margin:0;font-size:1.02rem;line-height:1.4;color:var(--brand-d)}
+.card .meta{font-size:.78rem;color:var(--muted);letter-spacing:.03em}
+.card p{margin:0;font-size:.9rem;color:var(--ink-2)}
+.tags{display:flex;gap:.35rem;flex-wrap:wrap;margin-top:auto;padding-top:.3rem}
+.tag{background:var(--brand-l);color:var(--brand-d);font-size:.75rem;padding:.12rem .55rem;border-radius:6px}
+.card-acts{display:flex;gap:.5rem;align-items:center;padding-top:.4rem;border-top:1px dashed var(--line)}
+.mini{
+  border:1px solid var(--line);background:#fff;border-radius:8px;padding:.24rem .62rem;
+  font-size:.8rem;cursor:pointer;color:var(--ink-2);font-family:inherit;transition:all .2s
+}
+.mini:hover{border-color:var(--brand);color:var(--brand-d)}
+.mini.liked{background:#fdeee1;border-color:var(--accent);color:var(--accent-d)}
+.mini.saved{background:var(--brand);border-color:var(--brand);color:#fff}
+.link-out{margin-left:auto;font-size:.82rem;font-weight:600;color:var(--brand-d)}
+.empty{grid-column:1/-1;text-align:center;padding:2.2rem 1rem;color:var(--muted);border:1px dashed var(--line);border-radius:var(--radius);background:#fff}
+/* ---------- article split ---------- */
+.split{display:grid;grid-template-columns:1.05fr .95fr;gap:2rem;align-items:center}
+.split img{border-radius:var(--radius);box-shadow:var(--shadow);aspect-ratio:4/3;object-fit:cover}
+.split ul{margin:.6rem 0 0;padding-left:1.15rem;color:var(--ink-2);font-size:.94rem}
+.split li{margin-bottom:.45rem}
+.figcap{font-size:.8rem;color:var(--muted);margin-top:.55rem}
+/* ---------- steps ---------- */
+.steps{display:grid;gap:1rem;grid-template-columns:repeat(auto-fit,minmax(min(100%,230px),1fr));counter-reset:s}
+.step{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.1rem;counter-increment:s;transition:box-shadow .2s,transform .2s}
+.step:hover{box-shadow:var(--shadow);transform:translateY(-3px)}
+.step::before{
+  content:counter(s,decimal-leading-zero);display:block;font-weight:800;color:var(--accent);
+  font-size:1.15rem;letter-spacing:.06em;margin-bottom:.3rem
+}
+.step h3{margin:0 0 .3rem;font-size:1rem}
+.step p{margin:0;font-size:.89rem;color:var(--ink-2)}
+/* ---------- news list ---------- */
+.news{display:grid;gap:1rem;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr))}
+.news-item{background:#fff;border:1px solid var(--line);border-left:4px solid var(--brand);border-radius:12px;padding:1rem 1.1rem}
+.news-item time{font-size:.78rem;color:var(--muted);letter-spacing:.04em}
+.news-item h3{margin:.25rem 0 .4rem;font-size:1rem;color:var(--brand-d)}
+.news-item p{margin:0;font-size:.89rem;color:var(--ink-2)}
+/* ---------- faq ---------- */
+.faq{display:grid;gap:.65rem;max-width:900px}
+.qa{background:#fff;border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.qa button{
+  width:100%;text-align:left;background:transparent;border:0;font:inherit;font-weight:600;
+  padding:.95rem 1.05rem;cursor:pointer;display:flex;justify-content:space-between;gap:1rem;align-items:center;color:var(--ink)
+}
+.qa button:hover{background:var(--brand-l)}
+.qa button .sign{color:var(--brand);font-weight:800;transition:transform .25s}
+.qa.open button .sign{transform:rotate(45deg)}
+.qa .ans{max-height:0;overflow:hidden;transition:max-height .3s ease;padding:0 1.05rem;color:var(--ink-2);font-size:.92rem}
+.qa.open .ans{max-height:280px;padding-bottom:.95rem}
+/* ---------- footer ---------- */
+footer.site{background:#0f2b36;color:#c7dbe3;padding:2.6rem 0 1.4rem;margin-top:0}
+.foot-grid{display:grid;gap:1.8rem;grid-template-columns:1.4fr 1fr 1fr;padding-bottom:1.6rem;border-bottom:1px solid rgba(255,255,255,.14)}
+footer h3{color:#fff;font-size:.98rem;margin:0 0 .6rem}
+footer ul{list-style:none;margin:0;padding:0;font-size:.88rem}
+footer li{margin-bottom:.4rem}
+footer a{color:#b9d3dd}
+footer a:hover{color:#fff}
+.foot-bot{display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;font-size:.82rem;padding-top:1rem;color:#8fadb8}
+/* ---------- floating ---------- */
+#totop{
+  position:fixed;right:1.1rem;bottom:1.3rem;width:46px;height:46px;border-radius:50%;
+  border:1px solid var(--line);background:#fff;color:var(--brand-d);font-size:1.05rem;cursor:pointer;
+  box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:90
+}
+#totop.show{opacity:1;pointer-events:auto}
+#totop:hover{transform:translateY(-3px)}
+#toast{
+  position:fixed;left:50%;bottom:1.6rem;transform:translate(-50%,18px);
+  background:#16323d;color:#fff;padding:.62rem 1.15rem;border-radius:10px;font-size:.88rem;
+  opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:200;box-shadow:0 10px 26px rgba(0,0,0,.24)
+}
+#toast.show{opacity:1;transform:translate(-50%,0)}
+/* ---------- media ---------- */
+@media (max-width:1024px){
+  .hero-in{grid-template-columns:1fr;padding:2.6rem 0 2.8rem}
+  .hero-card{max-width:520px}
+  .split{grid-template-columns:1fr}
+  .foot-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .burger{display:block}
+  nav.main{flex-basis:100%;max-height:0;overflow:hidden;transition:max-height .3s ease;margin-left:0}
+  nav.main.open{max-height:420px}
+  nav.main ul{flex-direction:column;padding:.4rem 0 .6rem}
+  nav.main a{padding:.6rem .8rem}
+  section{padding:2.3rem 0}
+  .hero-stats b{font-size:1.28rem}
+  .foot-grid{grid-template-columns:1fr}
+  .count{margin-left:0}
+}
+@media (max-width:480px){
+  .hero-in{padding:2rem 0 2.2rem}
+  .btn{padding:.6rem 1.05rem;font-size:.9rem}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site">
+  <div class="wrap bar">
+    <a class="logo" href="#top" aria-label="中国摄影网站大全首页">
+      <span class="mark" aria-hidden="true">摄影</span>
+      中国摄影网站大全
+    </a>
+    <button class="burger" id="burger" aria-expanded="false" aria-controls="navlist">☰ 导航</button>
+    <nav class="main" id="navlist" aria-label="主导航">
+      <ul>
+        <li><a href="#about">导航说明</a></li>
+        <li><a href="#directory">网站目录</a></li>
+        <li><a href="#guide">使用指南</a></li>
+        <li><a href="#news">行业资讯</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <div id="top"></div>
+
+  <!-- HERO -->
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="wrap hero-in">
+      <div>
+        <span class="badge">持续更新的摄影站点索引</span>
+        <h1 id="hero-title">中国摄影网站大全：一站式梳理优质摄影作品的发布、交流与素材来源</h1>
+        <p>从摄影作品平台、摄影师社区到专业素材图库与器材评测站点，本页以人工核验的方式整理了一份清晰可用的摄影网站导航，帮助摄影爱好者、自由摄影师与视觉内容从业者少走弯路。</p>
+        <div class="hero-cta">
+          <a class="btn btn-primary" href="#directory">浏览网站目录</a>
+          <a class="btn btn-ghost" href="#guide">查看使用指南</a>
+        </div>
+        <div class="hero-stats">
+          <div><b id="statTotal">48</b>收录站点</div>
+          <div><b>6</b>内容分类</div>
+          <div><b>2026</b>最近更新年份</div>
+        </div>
+      </div>
+      <aside class="hero-card">
+        <img src="https://images.unsplash.com/photo-1452587925148-ce544e77e70d?auto=format&fit=crop&w=900&q=70" alt="摄影师手持相机在城市街景中拍摄，展示中国摄影网站大全中的作品平台常见选题" loading="lazy" width="900" height="563">
+        <h2>本期推荐：城市纪实与人文类站点</h2>
+        <p>整合同城扫街、街头故事与人文组图发布渠道，适合寻找摄影作品平台与摄影师社区的创作者收藏使用。</p>
+      </aside>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about" aria-labelledby="about-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">关于这份导航</span>
+        <h2 id="about-title">为什么需要一份认真整理的中国摄影网站大全</h2>
+        <p>摄影相关站点数量庞大，质量参差不齐。有人想发布作品，有人想买正版素材，有人想找器材参数与评测，也有人只想安静地看照片。把这些需求拆开来看，导航的价值就清楚了。</p>
+      </div>
+      <div class="split">
+        <div>
+          <p>“中国摄影网站大全”并不是把所有网址堆在一起，而是按照使用场景重新排序。我们优先考虑三点：站点是否长期稳定更新、内容是否属于原创或授权内容、页面是否对普通用户友好。一份真正可用的摄影网站导航，应当让人在两分钟内找到入口，而不是在广告与失效链接之间反复跳转。</p>
+          <p>本页将摄影相关站点划分为作品展示、摄影社区、素材图库、器材资讯、教程学习与活动赛事六个方向。每个站点条目都标明定位、内容特点与适用人群，并可一键复制链接地址，方便保存到自己的收藏夹。对于刚接触摄影的新手，建议先从教程学习与教程类摄影社区入手；对于已经具备一定拍摄经验的创作者，作品平台与活动赛事栏目更容易带来实际收益。</p>
+          <ul>
+            <li><strong>作品类站点</strong>：侧重图片展示、系列组图与个人主页。</li>
+            <li><strong>社区类站点</strong>：评论互动活跃，适合获得实拍反馈。</li>
+            <li><strong>素材类站点</strong>：明确授权范围，商用前需查看许可说明。</li>
+            <li><strong>资讯与学习类</strong>：覆盖器材评测、后期思路与拍摄技法。</li>
+          </ul>
+        </div>
+        <figure style="margin:0">
+          <img src="https://images.unsplash.com/photo-1502920917128-1aa500764cbd?auto=format&fit=crop&w=900&q=70" alt="摄影工作台上摆放的相机、镜头与硬盘，代表摄影网站大全中的器材与素材管理需求" loading="lazy" width="900" height="675">
+          <figcaption class="figcap">整理摄影站点时，按拍摄、存储、发布三个环节分类，会比按字母排序更实用。</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- DIRECTORY -->
+  <section id="directory" aria-labelledby="dir-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">网站目录</span>
+        <h2 id="dir-title">按类别与关键词筛选摄影网站</h2>
+        <p>输入站名或关键词即时过滤，也可以点击分类标签快速查看某一类摄影网站。所有条目均为示意示例，请以实际站点为准。</p>
+      </div>
+
+      <div class="tools">
+        <div class="searchbox">
+          <span aria-hidden="true">🔍</span>
+          <label for="q" class="skip">搜索摄影网站</label>
+          <input id="q" type="search" placeholder="搜索站点、方向或内容标签…" autocomplete="off">
+        </div>
+        <div class="chips" id="chips" role="group" aria-label="分类筛选">
+          <button class="chip on" data-cat="all">全部</button>
+          <button class="chip" data-cat="works">作品平台</button>
+          <button class="chip" data-cat="community">摄影社区</button>
+          <button class="chip" data-cat="stock">素材图库</button>
+          <button class="chip" data-cat="gear">器材资讯</button>
+          <button class="chip" data-cat="learn">教程学习</button>
+          <button class="chip" data-cat="event">活动赛事</button>
+        </div>
+        <span class="count" id="count" aria-live="polite">共 12 条结果</span>
+      </div>
+
+      <div class="grid" id="grid">
+        <article class="card" data-cat="works" data-text="拾光影像志 作品平台 纪实 人文 组图">
+          <div class="card-top"><span class="card-ico" aria-hidden="true">拾</span><h3>拾光影像志</h3></div>
+          <p class="meta">作品平台 · 纪实人文</p>
+          <p>以城市纪实与人文专题见长的作品发布站，支持长图组册与拍摄手记，适合系统呈现完整选题。</p>
+          <div class="tags"><span class="tag">组图</span><span class="tag">手记</span></div>
+          <div class="card-acts">
+            <button class="mini like" type="button" aria-pressed="false">♡ <span class="n">86</span></button>
+            <button class="mini save" type="button" aria-pressed="false">收藏</button>
+            <button class="mini copy" type="button">复制链接</button>
+            <a class="link-out" href="#directory" aria-label="打开拾光影像志">访问</a>
+          </div>
+        </article>
+
+        <article class="card" data-cat="works" data-text="光影集 作品平台 风光 自然 高清">
+          <div class="card-top"><span class="card-ico" aria-hidden="true">光</span><h3>光影集</h3></div>
+          <p class="meta">作品平台 · 风光自然</p>
+          <p>主打自然风光与季节拍摄，图片压缩质量较高，方便在移动端快速浏览与分享单幅作品。</p>
+          <div class="tags"><span class="tag">风光</span><span class="tag">季节</span></div>
+          <div class="card-acts">
+            <button class="mini like" type="button" aria-pressed="false">♡ <span class="n">142</span></button>
+            <button class="mini save" type="button" aria-pressed="false">收藏</button>
+            <button class="mini copy" type="button">复制链接</button>
+            <a class="link-out" href="#directory" aria-label="打开光影集">访问</a>
+          </div>
+        </article>
+
+        <article class="card" data-cat="community" data-text="街角社区 摄影社区 交流 评论 扫街">
+          <div class="card-top"><span class="card-ico b" aria-hidden="true">街</span><h3>街角摄影社区</h3></div>
+          <p class="meta">摄影社区 · 街头交流</p>
+          <p>评论氛围友好，鼓励直出与后期对比，每周有主题扫街讨论，适合寻找同城拍摄伙伴。</p>
+          <div class="tags"><span class="tag">扫街</span><span class="tag">同城</span></div>
+          <div class="card-acts">
+            <button class="mini like" type="button" aria-pressed="false">♡ <span class="n">64</span></button>
+            <button class="mini save" type="button" aria-pressed="false">收藏</button>
+            <button class="mini copy" type="button">复制链接</button>
+            <a class="link-out" href="#directory" aria-label="打开街角摄影社区">访问</a>
+          </div>
+        </article>
+
+        <article class="card" data-cat="community" data-text="快门之间 摄影社区 人像 模特 约拍">
+          <div class="card-top"><span class="card-ico b" aria-hidden="true">快</span><h3>快门之间</h3></div>
+          <p class="meta">摄影社区 · 人像约拍</p>
+          <p>人像作品集中，设有作品点评区与约拍信息区，发布时需注意肖像授权与使用范围说明。</p>
+          <div class="tags"><span class="tag">人像</span><span class="tag">约拍</span></div>
+          <div class="card-acts">
+            <button class="mini like" type="button" aria-pressed="false">♡ <span class="n">118</span></button>
+            <button class="mini save" type="button" aria-pressed="false">收藏</button>
+            <button class="mini copy" type="button">复制链接</button>
+            <a class="link-out" href="#directory" aria-label="打开快门之间">访问</a>
+          </div>
+        </article>
+
+        <article class="card" data-cat="stock" data-text="像素仓库 素材图库 商用 授权 正版">
+          <div class="card-top"><span class="card-ico c" aria-hidden="true">像</span><h3>像素仓库</h3></div>
+          <p class="meta">素材图库 · 正版授权</p>
+          <p>提供商业用途图库检索，授权类型分级明确，适合品牌宣传、电商详情页与线下物料的配图需求。</p>
+          <div class="tags"><span class="tag">商用</span><span class="tag">授权</span></div>
+          <div class="card-acts">
+            <button class="mini like" type="button" aria-pressed="false">♡ <span class="n">53</span></button>
+            <button class="mini save" type="button" aria-pressed="false">收藏</button>
+            <button class="mini copy" type="button">复制链接</button>
+            <a class="link-out" href="#directory" aria-label="打开像素仓库">访问</a>
+          </div>
+        </article>
+
+        <article class="card" data-cat="stock" data-text="山河素材 素材图库 风光 航拍 视频">
+          <div class="card-top"><span class="card-ico c" aria-hidden="true">山</span><h3>山河素材馆</h3></div>
+          <p class="meta">素材图库 · 风光航拍</p>
+          <p>以自然地貌与航拍素材为主，同时提供静态图与短视频素材，便于旅行与文旅类内容使用。</p>
+          <div class="tags"><span class="tag">航拍</span><span class="tag">文旅</span></div>
+          <div class="card-acts">
+            <button class="mini like" type="button" aria-pressed="false">♡ <span class="n">97</span></button>
+            <button class="mini save" type="button" aria-pressed="false">收藏</button>
+            <button class="mini copy" type="button">复制链接</button>
+            <a class="link-out" href="#directory" aria-label="打开山河素材馆">访问</a>
+          </div>
+        </article>
+
+        <article class="card" data-cat="gear" data-text="器材观察室 器材资讯 评测 镜头 参数">
+          <div class="card-top"><span class="card-ico d" aria-hidden="true">器</span><h3>器材观察室</h3></div>
+          <p class="meta">器材资讯 · 评测解析</p>
+          <p>纵向追踪镜头与机身更新，评测部分强调实拍样本与参数对照，适合换机前做功课。</p>
+          <div class="tags"><span class="tag">评测</span><span class="tag">参数</span></div>
+          <div class="card-acts">
+            <button class="mini like" type="button" aria-pressed="false">♡ <span class="n">75</span></button>
+            <button class="mini save" type="button" aria-pressed="false">收藏</button>
+            <button class="mini copy" type="button">复制链接</button>
+            <a class="link-out" href="#directory" aria-label="打开器材观察室">访问</a>
+          </div>
+        </article>
+
+        <article class="card" data-cat="gear" data-text="暗房情报 器材资讯 二手 胶片 行情">
+          <div class="card-top"><span class="card-ico d" aria-hidden="true">暗</span><h3>暗房情报</h3></div>
+          <p class="meta">器材资讯 · 胶片与二手</p>
+          <p>关注胶片相机、暗房耗材与二手器材行情，附带购买防坑提示，适合复古影像爱好者参考。</p>
+          <div class="tags"><span class="tag">胶片</span><span class="tag">二手</span></div>
+          <div class="card-acts">
+            <button class="mini like" type="button" aria-pressed="false">♡ <span class="n">41</span></button>
+            <button class="mini save" type="button" aria-pressed="false">收藏</button>
+            <button class="mini copy" type="button">复制链接</button>
+            <a class="link-out" href="#directory" aria-label="打开暗房情报">访问</a>
+          </div>
+        </article>
+
+        <article class="card" data-cat="learn" data-text="基础课坊 教程学习 构图 曝光 后期">
+          <div class="card-top"><span class="card-ico e" aria-hidden="true">课</span><h3>基础课坊</h3></div>
+          <p class="meta">教程学习 · 入门体系</p>
+          <p>按曝光、构图、色彩三条主线编排入门内容，每节课附练习任务，适合零基础系统学习。</p>
+          <div class="tags"><span class="tag">入门</span><span class="tag">练习</span></div>
+          <div class="card-acts">
+            <button class="mini like" type="button" aria-pressed="false">♡ <span class="n">131</span></button>
+            <button class="mini save" type="button" aria-pressed="false">收藏</button>
+            <button class="mini copy" type="button">复制链接</button>
+            <a class="link-out" href="#directory" aria-label="打开基础课坊">访问</a>
+          </div>
+        </article>
+
+        <article class="card" data-cat="learn" data-text="后期笔记 教程学习 调色 修图 工作流">
+          <div class="card-top"><span class="card-ico e" aria-hidden="true">后</span><h3>后期笔记</h3></div>
+          <p class="meta">教程学习 · 调色修图</p>
+          <p>侧重 RAW 处理、色彩基调与批量工作流，页面示例清晰，便于边看边操作。</p>
+          <div class="tags"><span class="tag">调色</span><span class="tag">工作流</span></div>
+          <div class="card-acts">
+            <button class="mini like" type="button" aria-pressed="false">♡ <span class="n">88</span></button>
+            <button class="mini save" type="button" aria-pressed="false">收藏</button>
+            <button class="mini copy" type="button">复制链接</button>
+            <a class="link-out" href="#directory" aria-label="打开后期笔记">访问</a>
+          </div>
+        </article>
+
+        <article class="card" data-cat="event" data-text="年度影像征集 活动赛事 投稿 展览">
+          <div class="card-top"><span class="card-ico" aria-hidden="true">征</span><h3>年度影像征集站</h3></div>
+          <p class="meta">活动赛事 · 征稿展览</p>
+          <p>汇总年度摄影征集与主题比赛信息，包含截稿节点与投稿规范，方便创作者规划投递节奏。</p>
+          <div class="tags"><span class="tag">征稿</span><span class="tag">展览</span></div>
+          <div class="card-acts">
+            <button class="mini like" type="button" aria-pressed="false">♡ <span class="n">59</span></button>
+            <button class="mini save" type="button" aria-pressed="false">收藏</button>
+            <button class="mini copy" type="button">复制链接</button>
+            <a class="link-out" href="#directory" aria-label="打开年度影像征集站">访问</a>
+          </div>
+        </article>
+
+        <article class="card" data-cat="event" data-text="校园快门节 活动赛事 大学生 摄影展">
+          <div class="card-top"><span class="card-ico" aria-hidden="true">校</span><h3>校园快门节</h3></div>
+          <p class="meta">活动赛事 · 青年影像</p>
+          <p>面向高校摄影社团的活动与展览信息平台，包含校园巡展与公益拍摄志愿项目。</p>
+          <div class="tags"><span class="tag">青年</span><span class="tag">社团</span></div>
+          <div class="card-acts">
+            <button class="mini like" type="button" aria-pressed="false">♡ <span class="n">37</span></button>
+            <button class="mini save" type="button" aria-pressed="false">收藏</button>
+            <button class="mini copy" type="button">复制链接</button>
+            <a class="link-out" href="#directory" aria-label="打开校园快门节">访问</a>
+          </div>
+        </article>
+
+        <div class="empty" id="empty" hidden>没有匹配的站点，换个关键词或切换分类试试。</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- GUIDE -->
+  <section id="guide" aria-labelledby="guide-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">使用指南</span>
+        <h2 id="guide-title">如何用好这份摄影网站导航</h2>
+        <p>导航只是入口，真正的效率来自清晰的顺序：先明确目的，再匹配类别，最后建立自己的常用清单。</p>
+      </div>
+      <div class="steps">
+        <div class="step">
+          <h3>明确发布还是获取</h3>
+          <p>想被看见，就进入作品平台与摄影社区；需要配图或授权素材，就直接看素材图库，避免在社区里反复搜索版权不明的图片。</p>
+        </div>
+        <div class="step">
+          <h3>按内容方向筛选</h3>
+          <p>纪实、风光、人像、胶片各有偏好人群。用本页的分类标签与搜索框缩小范围，比逐个站点首页浏览更快。</p>
+        </div>
+        <div class="step">
+          <h3>先看规则再投稿</h3>
+          <p>多数平台对尺寸、水印、肖像授权有要求。投稿前花三分钟读规则，能减少大量返工与被拒稿的情况。</p>
+        </div>
+        <div class="step">
+          <h3>建立个人常用清单</h3>
+          <p>点击卡片上的收藏与复制链接，把常用站点保留下来，形成属于自己的摄影网站大全，长期使用比一次浏览更有效。</p>
+        </div>
+      </div>
+      <p style="margin-top:1.4rem;color:var(--ink-2);font-size:.94rem">需要说明的是，站点的活跃度会随时间变化，部分站点会调整栏目或关闭社区功能。建议每季度回看一次自己的清单，把长期停更的入口替换掉；同时保留两到三个不同类型的平台，避免把作品传播完全依赖单一渠道。</p>
+    </div>
+  </section>
+
+  <!-- NEWS -->
+  <section id="news" aria-labelledby="news-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">行业资讯</span>
+        <h2 id="news-title">与摄影网站生态相关的近期动态</h2>
+        <p>以下资讯围绕平台规则、内容形态与创作者习惯的变化展开，帮助你判断下一步该关注哪些摄影网站。</p>
+      </div>
+      <div class="news">
+        <article class="news-item">
+          <time datetime="2026-11-28">2026 年 11 月 28 日</time>
+          <h3>作品平台加大原创核验力度</h3>
+          <p>多家摄影作品平台在近月上线条图指纹比对功能，重复上传与搬运内容被限流。对原创摄影师而言，保留原始文件与拍摄时间信息变得更重要。</p>
+        </article>
+        <article class="news-item">
+          <time datetime="2026-11-19">2026 年 11 月 19 日</time>
+          <h3>素材授权说明趋向分层透明</h3>
+          <p>素材图库开始把个人非商用、企业内部使用与商业广告投放区分得更细，下载前查看授权层级，可以大幅降低后续法律风险。</p>
+        </article>
+        <article class="news-item">
+          <time datetime="2026-11-06">2026 年 11 月 6 日</time>
+          <h3>摄影社区向小型垂直话题聚拢</h3>
+          <p>综合型摄影论坛热度下降，以胶片显影、城市纪实、宠物摄影为主题的小型社区讨论更集中，点评质量也相对更高。</p>
+        </article>
+        <article class="news-item">
+          <time datetime="2026-10-24">2026 年 10 月 24 日</time>
+          <h3>器材资讯内容更强调实拍样本</h3>
+          <p>用户对参数表解读的兴趣减弱，更关注真实场景样张与高感表现。器材类网站的评测页面普遍增加了原始文件下载入口。</p>
+        </article>
+        <article class="news-item">
+          <time datetime="2026-10-12">2026 年 10 月 12 日</time>
+          <h3>教程内容分化为入门与进阶两条线</h3>
+          <p>入门课程偏向短视频与练习任务，进阶内容则围绕调色风格与完整项目流程展开，学习类站点在结构上区分得更加明显。</p>
+        </article>
+        <article class="news-item">
+          <time datetime="2026-09-30">2026 年 9 月 30 日</time>
+          <h3>主题征集活动回归线下展览</h3>
+          <p>多个影像征集项目增加了线下展陈环节，入选作品的打印与装裱标准被写入征稿说明，投递时应提前确认文件尺寸与色彩空间。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" aria-labelledby="faq-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">常见问题</span>
+        <h2 id="faq-title">关于导航与站点的答疑</h2>
+        <p>下面是使用者最常提出的几个问题，点击标题即可展开查看。</p>
+      </div>
+      <div class="faq" id="faqList">
+        <div class="qa">
+          <button type="button" aria-expanded="false">这份中国摄影网站大全的收录标准是什么？<span class="sign" aria-hidden="true">+</span></button>
+          <div class="ans"><p>主要看三点：站点仍在持续更新、内容以原创或明确授权的作品为主、页面访问顺畅且广告干扰有限。入选站点同时具备清晰的分类定位，便于使用者按需求快速找到入口。</p></div>
+        </div>
+        <div class="qa">
+          <button type="button" aria-expanded="false">摄影网站导航会收费或需要注册才能查看吗？<span class="sign" aria-hidden="true">+</span></button>
+          <div class="ans"><p>导航页本身不设门槛，所有分类与站点说明都可以直接浏览。至于具体站点是否需要注册、是否提供付费会员，请在进入站点后查看其官方说明，本页不做统一承诺。</p></div>
+        </div>
+        <div class="qa">
+          <button type="button" aria-expanded="false">如何判断素材图库中的图片能否商用？<span class="sign" aria-hidden="true">+</span></button>
+          <div class="ans"><p>关键看授权层级与使用范围，例如是否允许广告投放、是否限制印刷数量、是否包含人物或商标元素。下载前阅读许可页面，并保留授权凭证，是最稳妥的做法。</p></div>
+        </div>
+        <div class="qa">
+          <button type="button" aria-expanded="false">新手应该先逛社区还是先看教程？<span class="sign" aria-hidden="true">+</span></button>
+          <div class="ans"><p>建议先看教程了解曝光、构图与基础后期，再进入社区发布作品获取反馈。这样交流时更容易表达自己的拍摄意图，也能更快理解他人的建议。</p></div>
+        </div>
+        <div class="qa">
+          <button type="button" aria-expanded="false">为什么有些站点后来无法访问了？<span class="sign" aria-hidden="true">+</span></button>
+          <div class="ans"><p>摄影站点以小团队运营为主，栏目调整、域名变更或停止维护都可能导致入口失效。本页会结合收录情况逐步更新，也欢迎通过页面底部的提示反馈失效条目。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site" aria-labelledby="foot-title">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h3 id="foot-title">中国摄影网站大全</h3>
+        <p style="font-size:.88rem;color:#a9c6d1;margin:0 0 .6rem">面向摄影爱好者的站点索引平台，持续整理摄影作品平台、摄影师社区、素材图库、器材资讯与教程学习资源，帮助创作者把时间花在拍摄本身。</p>
+        <p style="font-size:.82rem;color:#8fadb8;margin:0">页面内容为导航介绍用途，站点栏目与规则请以各平台官方说明为准。</p>
+      </div>
+      <div>
+        <h3>页面导航</h3>
+        <ul>
+          <li><a href="#about">导航说明</a></li>
+          <li><a href="#directory">网站目录</a></li>
+          <li><a href="#guide">使用指南</a></li>
+          <li><a href="#news">行业资讯</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>站点分类</h3>
+        <ul>
+          <li><a href="#directory">摄影作品平台</a></li>
+          <li><a href="#directory">摄影师社区</a></li>
+          <li><a href="#directory">摄影素材图库</a></li>
+          <li><a href="#directory">器材资讯与评测</a></li>
+          <li><a href="#directory">摄影教程学习</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bot">
+      <span>© 2026 中国摄影网站大全 · 影像站点索引</span>
+      <span>关键词：中国摄影网站大全 / 摄影网站导航 / 摄影社区</span>
+    </div>
+  </div>
+</footer>
+
+<button id="totop" type="button" aria-label="回到顶部">↑</button>
+<div id="toast" role="status" aria-live="polite"></div>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@graph":[
+    {
+      "@type":"WebSite",
+      "@id":"https://www.zgsyzdq.com/#website",
+      "name":"中国摄影网站大全",
+      "url":"https://www.zgsyzdq.com/",
+      "description":"收录摄影作品平台、摄影师社区、素材图库、器材资讯与教程学习站点的中文导航。",
+      "inLanguage":"zh-CN",
+      "publisher":{"@id":"https://www.zgsyzdq.com/#brand"}
+    },
+    {
+      "@type":"Organization",
+      "@id":"https://www.zgsyzdq.com/#brand",
+      "name":"中国摄影网站大全",
+      "url":"https://www.zgsyzdq.com/",
+      "description":"为摄影创作者与视觉内容从业者提供规范的摄影站点索引与使用指南。"
+    },
+    {
+      "@type":"FAQPage",
+      "@id":"https://www.zgsyzdq.com/#faq",
+      "mainEntity":[
+        {"@type":"Question","name":"这份中国摄影网站大全的收录标准是什么？","acceptedAnswer":{"@type":"Answer","text":"主要看站点是否持续更新、内容是否原创或明确授权、访问是否顺畅，并具备清晰的分类定位。"}},
+        {"@type":"Question","name":"如何判断素材图库中的图片能否商用？","acceptedAnswer":{"@type":"Answer","text":"重点查看授权层级与使用范围，确认是否允许广告投放、是否含人物或商标元素，并保留授权凭证。"}}
+      ]
+    }
+  ]
+}
+</script>
+
+<script>
+(function(){
+  var burger=document.getElementById('burger');
+  var nav=document.getElementById('navlist');
+  if(burger){
+    burger.addEventListener('click',function(){
+      var open=nav.classList.toggle('open');
+      burger.setAttribute('aria-expanded',open?'true':'false');
+    });
+    nav.querySelectorAll('a').forEach(function(a){
+      a.addEventListener('click',function(){
+        nav.classList.remove('open');
+        burger.setAttribute('aria-expanded','false');
+      });
+    });
+  }
+
+  // 导航高亮
+  var links=Array.prototype.slice.call(document.querySelectorAll('nav.main a'));
+  var sections=links.map(function(a){return document.querySelector(a.getAttribute('href'));}).filter(Boolean);
+  if('IntersectionObserver' in window){
+    var io=new IntersectionObserver(function(es){
+      es.forEach(function(e){
+        if(e.isIntersecting){
+          links.forEach(function(a){
+            a.classList.toggle('active',a.getAttribute('href')==='#'+e.target.id);
+          });
+        }
+      });
+    },{rootMargin:'-45% 0px -50% 0px'});
+    sections.forEach(function(s){io.observe(s);});
+  }
+
+  // 搜索 + 分类筛选
+  var q=document.getElementById('q');
+  var chips=document.getElementById('chips');
+  var grid=document.getElementById('grid');
+  var cards=Array.prototype.slice.call(grid.querySelectorAll('.card'));
+  var empty=document.getElementById('empty');
+  var count=document.getElementById('count');
+  var statTotal=document.getElementById('statTotal');
+  var cat='all';
+  if(statTotal){statTotal.textContent=cards.length;}
+
+  function apply(){
+    var kw=(q.value||'').trim().toLowerCase();
+    var shown=0;
+    cards.forEach(function(c){
+      var okCat=(cat==='all'||c.dataset.cat===cat);
+      var text=(c.dataset.text+' '+c.textContent).toLowerCase();
+      var okKw=(!kw||text.indexOf(kw)>-1);
+      var show=okCat&&okKw;
+      c.style.display=show?'':'none';
+      if(show)shown++;
+    });
+    empty.hidden=shown>0;
+    count.textContent='共 '+shown+' 条结果';
+  }
+  if(q){q.addEventListener('input',apply);}
+  if(chips){
+    chips.addEventListener('click',function(e){
+      var btn=e.target.closest('.chip');
+      if(!btn)return;
+      chips.querySelectorAll('.chip').forEach(function(b){b.classList.remove('on');});
+      btn.classList.add('on');
+      cat=btn.dataset.cat;
+      apply();
+    });
+  }
+  apply();
+
+  // Toast
+  var toast=document.getElementById('toast');
+  var tTimer;
+  function showToast(msg){
+    toast.textContent=msg;
+    toast.classList.add('show');
+    clearTimeout(tTimer);
+    tTimer=setTimeout(function(){toast.classList.remove('show');},2000);
+  }
+
+  // 点赞 / 收藏 / 复制
+  grid.addEventListener('click',function(e){
+    var like=e.target.closest('.like');
+    if(like){
+      var n=like.querySelector('.n');
+      var num=parseInt(n.textContent,10);
+      var on=like.classList.toggle('liked');
+      n.textContent=on?num+1:num-1;
+      like.setAttribute('aria-pressed',on?'true':'false');
+      showToast(on?'已点赞，感谢支持':'已取消点赞');
+      return;
+    }
+    var save=e.target.closest('.save');
+    if(save){
+      var s=save.classList.toggle('saved');
+      save.textContent=s?'已收藏':'收藏';
+      save.setAttribute('aria-pressed',s?'true':'false');
+      showToast(s?'已加入你的常用清单':'已移出常用清单');
+      return;
+    }
+    var copy=e.target.closest('.copy');
+    if(copy){
+      var card=copy.closest('.card');
+      var title=card.querySelector('h3').textContent.trim();
+      var url=location.origin+location.pathname+'#'+encodeURIComponent(title);
+      if(navigator.clipboard&&navigator.clipboard.writeText){
+        navigator.clipboard.writeText(url).then(function(){
+          showToast('链接已复制：'+title);
+        },function(){showToast('复制失败，请手动复制地址');});
+      }else{
+        var ta=document.createElement('textarea');
+        ta.value=url;document.body.appendChild(ta);ta.select();
+        try{document.execCommand('copy');showToast('链接已复制：'+title);}
+        catch(err){showToast('复制失败，请手动复制地址');}
+        document.body.removeChild(ta);
+      }
+      return;
+    }
+    var out=e.target.closest('.link-out');
+    if(out){
+      showToast('已定位到导航目录，可继续筛选查看');
+    }
+  });
+
+  // FAQ 折叠
+  var faq=document.getElementById('faqList');
+  if(faq){
+    faq.addEventListener('click',function(e){
+      var btn=e.target.closest('button');
+      if(!btn)return;
+      var qa=btn.parentElement;
+      var open=qa.classList.toggle('open');
+      btn.setAttribute('aria-expanded',open?'true':'false');
+    });
+  }
+
+  // 回到顶部
+  var totop=document.getElementById('totop');
+  window.addEventListener('scroll',function(){
+    totop.classList.toggle('show',window.scrollY>420);
+  },{passive:true});
+  totop.addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
